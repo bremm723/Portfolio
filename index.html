@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio personal – Web Developer & Creative Tech Enthusiast." />
+  <meta name="author" content="Brama" />
+  <meta property="og:title" content="Brama – Portfolio" />
+  <meta property="og:description" content="Web Developer & Creative Tech Enthusiast." />
+  <meta property="og:type" content="website" />
+  <title>Brama – Portfolio</title>
+
+  <!-- Google Fonts: Space Grotesk + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a href="#hero" class="nav__logo">brama<span class="nav__logo-cursor">_</span></a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about" class="nav__link">Tentang</a></li>
+        <li><a href="#projects" class="nav__link">Proyek</a></li>
+<!--        <li><a href="#credentials" class="nav__link">Sertifikasi</a></li> -->
+        <li><a href="#contact" class="nav__link">Kontak</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Ganti tema terang/gelap">
+          <span class="theme-toggle__icon">☀</span>
+        </button>
+        <button class="nav__hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero" aria-label="Beranda">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow fade-in">Halo, saya</p>
+        <h1 class="hero__name fade-in">Brama<span class="hero__dot">.</span></h1>
+        <p class="hero__tagline fade-in">
+          <span id="typing-target"></span><span class="typing-cursor" aria-hidden="true">|</span>
+        </p>
+        <p class="hero__bio fade-in">
+          Saya membangun pengalaman web yang cepat, bersih, dan bermakna — 
+          mulai dari antarmuka yang intuitif hingga infrastruktur yang tangguh.
+        </p>
+        <div class="hero__cta fade-in">
+          <a href="#projects" class="btn btn--primary">Lihat Portfolio</a>
+          <a href="#contact" class="btn btn--ghost">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero__bg-grid" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===================== TENTANG & SKILLS ===================== -->
+    <section class="about section" id="about" aria-label="Tentang Saya">
+      <div class="container">
+        <h2 class="section__title reveal">Tentang Saya</h2>
+        <div class="about__layout">
+          <div class="about__text reveal">
+            <p>
+              Saya seorang <strong>Web Developer & Sysadmin</strong> yang gemar meracik solusi digital 
+              dari layer terdalam infrastruktur hingga piksel paling depan di layar pengguna. 
+              Dengan latar belakang di bidang teknologi kreatif, saya percaya bahwa kode yang baik 
+              adalah kode yang tidak hanya berjalan cepat, tetapi juga mudah dibaca.
+            </p>
+            <p>
+              Di luar layar, saya aktif berkontribusi di komunitas open-source dan terus mengeksplorasi 
+              persimpangan antara seni dan teknologi.
+            </p>
+          </div>
+
+          <div class="skills reveal">
+            <h3 class="skills__heading">Tech Stack</h3>
+            <div class="skills__grid" id="skills-grid">
+              <!-- Diisi via JS atau langsung di sini -->
+              <div class="skill-badge" data-level="90">HTML5</div>
+              <div class="skill-badge" data-level="85">CSS3</div>
+              <div class="skill-badge" data-level="80">JavaScript</div>
+              <div class="skill-badge" data-level="75">Linux</div>
+              <div class="skill-badge" data-level="70">Docker</div>
+              <div class="skill-badge" data-level="68">Git</div>
+              <div class="skill-badge" data-level="65">Nginx</div>
+              <div class="skill-badge" data-level="60">Bash</div>
+              <div class="skill-badge" data-level="55">Python</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="projects section" id="projects" aria-label="Showcase Proyek">
+      <div class="container">
+        <h2 class="section__title reveal">Proyek</h2>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter kategori proyek">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Dev</button>
+          <button class="filter-btn" data-filter="photo" role="tab" aria-selected="false">Photography</button>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="projects__grid" id="projects-grid">
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__img-wrap">
+              <img
+                src="assets/projects,assets/project1.png"
+                alt="Thumbnail proyek 1"
+                loading="lazy"
+                width="400"
+                height="225"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+              />
+              <div class="project-card__placeholder" style="display:none" aria-hidden="true">
+                <span>project1.png</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Interior Design Landing Page</h3>
+              <p class="project-card__desc">Landing Page for Interior Design Company</p>
+              <div class="project-card__tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JS</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://github.com/bremm723/kubik-design" class="btn btn--sm" target="_blank" rel="https://github.com/bremm723/kubik-design">GitHub</a>
+                <a href="https://bremm723.github.io/kubik-design/" class="btn btn--sm btn--ghost" target="_blank" rel="https://bremm723.github.io/kubik-design/">Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__img-wrap">
+              <img
+                src="assets/projects,assets/project2.png"
+                alt="Thumbnail proyek 2"
+                loading="lazy"
+                width="400"
+                height="225"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+              />
+              <div class="project-card__placeholder" style="display:none" aria-hidden="true">
+                <span>project2.png</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Online Tutoring App</h3>
+              <p class="project-card__desc">Deskripsi singkat proyek. Infrastruktur otomatis yang dibangun untuk efisiensi deployment.</p>
+              <div class="project-card__tags">
+                <span class="tag">Next.js</span>
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">postgreeSQL</span>
+                <span class="tag">Docker</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://github.com/bremm723/Bimble-LMS-" class="btn btn--sm" target="_blank" rel="https://github.com/bremm723/Bimble-LMS-">GitHub</a>
+                <a href="https://bimble-lms.vercel.app/" class="btn btn--sm btn--ghost" target="_blank" rel="https://bimble-lms.vercel.app/">Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__img-wrap">
+              <img
+                src="assets/projects,assets/project3.png"
+                alt="Thumbnail proyek 3"
+                loading="lazy"
+                width="400"
+                height="225"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+              />
+              <div class="project-card__placeholder" style="display:none" aria-hidden="true">
+                <span>project3.png</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Personal Website</h3>
+              <p class="project-card__desc">Personal Website Yohanes Bramananda Watodey</p>
+              <div class="project-card__tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JS</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://bramananda.my.id/" class="btn btn--sm" target="_blank" rel="https://bramananda.my.id/">Website</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__img-wrap">
+              <img
+                src="assets/projects,assets/project4.png"
+                alt="Thumbnail proyek 3"
+                loading="lazy"
+                width="400"
+                height="225"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+              />
+              <div class="project-card__placeholder" style="display:none" aria-hidden="true">
+                <span>project3.png</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Personal Website yassntynd</h3>
+              <p class="project-card__desc">Personal & Portfolio Website</p>
+              <div class="project-card__tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JS</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://yassntynd.vercel.app/" class="btn btn--sm" target="_blank" rel="https://yassntynd.vercel.app/">Website</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="photo">
+            <div class="project-card__img-wrap">
+              <img
+                src="assets/projects,assets/project5.png"
+                alt="Thumbnail proyek 5"
+                loading="lazy"
+                width="400"
+                height="225"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+              />
+              <div class="project-card__placeholder" style="display:none" aria-hidden="true">
+                <span>project5.png</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Photography</h3>
+              <p class="project-card__desc">Deskripsi singkat tools atau utility yang dibangun untuk mempercepat workflow.</p>
+              <div class="project-card__tags">
+                <span class="tag">Camera</span>
+                <span class="tag">Photography</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://816954.lightfolio.com/gallery/hasil-foto" class="btn btn--sm" target="_blank" rel="https://816954.lightfolio.com/gallery/hasil-foto">Website</a>
+              </div>              
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CREDENTIALS / SERTIFIKASI ===================== -->
+<!--
+    <section class="credentials section" id="credentials" aria-label="Sertifikasi dan Kredensial">
+      <div class="container">
+        <h2 class="section__title reveal">Sertifikasi</h2>
+        <div class="credentials__list" id="credentials-list">
+
+          <div class="credential-item reveal">
+            <button class="credential-item__trigger" aria-expanded="false" aria-controls="cert-detail-1">
+              <div class="credential-item__left">
+                <span class="credential-item__icon" aria-hidden="true">🏆</span>
+                <div>
+                  <p class="credential-item__name">Nama Sertifikasi / Pelatihan</p>
+                  <p class="credential-item__issuer">Penerbit · Tahun</p>
+                </div>
+              </div>
+              <span class="credential-item__chevron" aria-hidden="true">›</span>
+            </button>
+            <div class="credential-item__detail" id="cert-detail-1" hidden>
+              <p>Deskripsi singkat sertifikasi, kompetensi yang diuji, atau hal yang dipelajari.</p>
+              <a href="#" class="btn btn--sm" target="_blank" rel="noopener">Verifikasi Sertifikat ↗</a>
+            </div>
+          </div>
+
+          <div class="credential-item reveal">
+            <button class="credential-item__trigger" aria-expanded="false" aria-controls="cert-detail-2">
+              <div class="credential-item__left">
+                <span class="credential-item__icon" aria-hidden="true">📜</span>
+                <div>
+                  <p class="credential-item__name">Nama Sertifikasi Kedua</p>
+                  <p class="credential-item__issuer">Penerbit · Tahun</p>
+                </div>
+              </div>
+              <span class="credential-item__chevron" aria-hidden="true">›</span>
+            </button>
+            <div class="credential-item__detail" id="cert-detail-2" hidden>
+              <p>Deskripsi singkat sertifikasi ini dan relevansinya terhadap bidang keahlian.</p>
+              <a href="#" class="btn btn--sm" target="_blank" rel="noopener">Verifikasi Sertifikat ↗</a>
+            </div>
+          </div>
+
+          <div class="credential-item reveal">
+            <button class="credential-item__trigger" aria-expanded="false" aria-controls="cert-detail-3">
+              <div class="credential-item__left">
+                <span class="credential-item__icon" aria-hidden="true">🎓</span>
+                <div>
+                  <p class="credential-item__name">Nama Sertifikasi Ketiga</p>
+                  <p class="credential-item__issuer">Penerbit · Tahun</p>
+                </div>
+              </div>
+              <span class="credential-item__chevron" aria-hidden="true">›</span>
+            </button>
+            <div class="credential-item__detail" id="cert-detail-3" hidden>
+              <p>Deskripsi singkat sertifikasi ini.</p>
+              <a href="#" class="btn btn--sm" target="_blank" rel="noopener">Verifikasi Sertifikat ↗</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+-->
+
+    <!-- ===================== KONTAK ===================== -->
+    <section class="contact section" id="contact" aria-label="Hubungi Saya">
+      <div class="container">
+        <h2 class="section__title reveal">Hubungi Saya</h2>
+        <div class="contact__layout">
+
+          <div class="contact__info reveal">
+            <p>Punya proyek menarik atau sekadar ingin berdiskusi? Saya selalu terbuka untuk kolaborasi.</p>
+            <div class="contact__quick-links">
+              <a href="https://wa.me/6289522693311?text=Halo%20Brama%2C%20saya%20tertarik%20untuk%20berkolaborasi!"
+                 class="quick-link" target="_blank" rel="noopener" aria-label="Hubungi via WhatsApp">
+                <span class="quick-link__icon" aria-hidden="true">💬</span>
+                <span>WhatsApp</span>
+              </a>
+              <a href="https://linkedin.com/in/yohanes-bramananda-47446a338/"
+                 class="quick-link" target="_blank" rel="noopener" aria-label="Profil LinkedIn">
+                <span class="quick-link__icon" aria-hidden="true">🔗</span>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/bremm723"
+                 class="quick-link" target="_blank" rel="noopener" aria-label="Profil GitHub">
+                <span class="quick-link__icon" aria-hidden="true">⌥</span>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Nama</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Nama lengkap Anda" required />
+              <span class="form-error" id="name-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="email@contoh.com" required />
+              <span class="form-error" id="email-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Pesan</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Ceritakan proyeknya..." rows="5" required></textarea>
+              <span class="form-error" id="message-error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+              Kirim Pesan
+            </button>
+            <p class="form-success" id="form-success" hidden>✓ Pesan terkirim! Saya akan membalas segera.</p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="footer-year"></span> Brama. Dibuat dengan 🤍 dan vanilla JS.</p>
+      <a href="#hero" class="back-to-top" aria-label="Kembali ke atas">↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
