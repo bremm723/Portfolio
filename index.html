@@ -3,12 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio personal – Web Developer & Creative Tech Enthusiast." />
-  <meta name="author" content="Brama" />
-  <meta property="og:title" content="Brama – Portfolio" />
-  <meta property="og:description" content="Web Developer & Creative Tech Enthusiast." />
+  <meta name="description" content="Kamiratih Labs – Tech & Visual Studio. Membangun infrastruktur web tangguh dan estetika visual premium." />
+  <meta name="author" content="Kamiratih Labs" />
+  <meta property="og:title" content="Kamiratih Labs – Tech & Visual Studio" />
+  <meta property="og:description" content="Membangun solusi digital dari layer terdalam infrastruktur hingga estetika visual premium." />
   <meta property="og:type" content="website" />
-  <title>Brama – Portfolio</title>
+  <title>Kamiratih Labs – Tech & Visual Studio</title>
+
+  <!-- Favicon Ikon Baru (KL Favicon) -->
+  <link rel="icon" type="image/png" href="assets/projects,assets/logo.png" />
 
   <!-- Google Fonts: Space Grotesk + Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -25,13 +28,12 @@
   <!-- ===================== NAVIGATION ===================== -->
   <header class="site-header" id="site-header">
     <nav class="nav container" aria-label="Navigasi utama">
-      <a href="#hero" class="nav__logo">brama<span class="nav__logo-cursor">_</span></a>
+      <a href="#hero" class="nav__logo">kamiratih<span class="nav__logo-cursor">.labs</span></a>
 
       <ul class="nav__links" id="nav-links">
-        <li><a href="#about" class="nav__link">Tentang</a></li>
-        <li><a href="#projects" class="nav__link">Proyek</a></li>
-<!--        <li><a href="#credentials" class="nav__link">Sertifikasi</a></li> -->
-        <li><a href="#contact" class="nav__link">Kontak</a></li>
+        <li><a href="#about" class="nav__link">Filosofi</a></li>
+        <li><a href="#projects" class="nav__link">Showcase</a></li>
+        <li><a href="#contact" class="nav__link">Kolaborasi</a></li>
       </ul>
 
       <div class="nav__actions">
@@ -50,61 +52,54 @@
     <!-- ===================== HERO ===================== -->
     <section class="hero" id="hero" aria-label="Beranda">
       <div class="container hero__inner">
-        <p class="hero__eyebrow fade-in">Halo, saya</p>
-        <h1 class="hero__name fade-in">Yohanes Bramananda Watodey<span class="hero__dot">.</span></h1>
+        <p class="hero__eyebrow fade-in">Tech & Visual Studio</p>
+        <h1 class="hero__name fade-in">Kamiratih Labs<span class="hero__dot">.</span></h1>
         <p class="hero__tagline fade-in">
           <span id="typing-target"></span><span class="typing-cursor" aria-hidden="true">|</span>
         </p>
         <p class="hero__bio fade-in">
-          Saya membangun pengalaman web yang cepat, bersih, dan bermakna — 
-          mulai dari antarmuka yang intuitif hingga infrastruktur yang tangguh.
+          Kami menyelaraskan ketajaman kode dan keindahan estetika. Membangun pengalaman digital yang cepat, aman, dan memikat mata — mulai dari sistem infrastruktur yang tangguh hingga detail piksel lensa paling depan.
         </p>
         <div class="hero__cta fade-in">
-          <a href="#projects" class="btn btn--primary">Lihat Portfolio</a>
-          <a href="#contact" class="btn btn--ghost">Hubungi Saya</a>
+          <a href="#projects" class="btn btn--primary">Lihat Karya Kami</a>
+          <a href="#contact" class="btn btn--ghost">Mulai Kolaborasi</a>
         </div>
       </div>
       <div class="hero__bg-grid" aria-hidden="true"></div>
     </section>
 
     <!-- ===================== TENTANG & SKILLS ===================== -->
-    <section class="about section" id="about" aria-label="Tentang Saya">
+    <section class="about section" id="about" aria-label="Tentang Kami">
       <div class="container">
-        <h2 class="section__title reveal">Tentang Saya</h2>
+        <h2 class="section__title reveal">Filosofi</h2>
         <div class="about__layout">
           <div class="about__text reveal">
             <p>
-              Saya seorang <strong>Web Developer & Sysadmin</strong> yang gemar meracik solusi digital 
-              dari layer terdalam infrastruktur hingga piksel paling depan di layar pengguna. 
-              Dengan latar belakang di bidang teknologi kreatif, saya percaya bahwa kode yang baik 
-              adalah kode yang tidak hanya berjalan cepat, tetapi juga mudah dibaca.
+              <strong>Kamiratih Labs</strong> lahir dari visi untuk meleburkan batas antara logika teknologi dan keanggunan seni. Terinspirasi dari esensi kecantikan dan cahaya penandu, kami memperlakukan baris kode dan komposisi visual sebagai satu kesatuan karya artisan digital.
             </p>
             <p>
-              Di luar layar, saya aktif berkontribusi di komunitas open-source dan terus mengeksplorasi 
-              persimpangan antara seni dan teknologi.
+              Kami merancang arsitektur web, mengoptimalkan sirkuit performa server, dan menangkap momen bermakna lewat lensa fotografi dengan standar akurasi tinggi. Bagi kami, sistem yang tangguh wajib diimbangi dengan visual yang memanjakan mata pengguna.
             </p>
           </div>
 
           <div class="skills reveal">
-            <h3 class="skills__heading">Tech Stack</h3>
+            <h3 class="skills__heading">Core Expertise</h3>
             <div class="skills__grid" id="skills-grid">
-              <!-- Diisi via JS atau langsung di sini -->
-              <div class="skill-badge" data-level="90">HTML5</div>
-              <div class="skill-badge" data-level="85">CSS3</div>
-              <div class="skill-badge" data-level="80">JavaScript</div>
+              <div class="skill-badge" data-level="90">Web Dev</div>
+              <div class="skill-badge" data-level="85">Photography</div>
+              <div class="skill-badge" data-level="80">Sysadmin</div>
               <div class="skill-badge" data-level="75">Linux</div>
               <div class="skill-badge" data-level="70">Docker</div>
-              <div class="skill-badge" data-level="68">Git</div>
               <div class="skill-badge" data-level="65">Nginx</div>
-              <div class="skill-badge" data-level="60">Bash</div>
-              <div class="skill-badge" data-level="55">Python</div>
+              <div class="skill-badge" data-level="60">DevOps</div>
+              <div class="skill-badge" data-level="55">UI/UX Design</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================== PROJECTS ===================== -->
+ <!-- ===================== PROJECTS ===================== -->
     <section class="projects section" id="projects" aria-label="Showcase Proyek">
       <div class="container">
         <h2 class="section__title reveal">Proyek</h2>
@@ -266,79 +261,16 @@
       </div>
     </section>
 
-    <!-- ===================== CREDENTIALS / SERTIFIKASI ===================== -->
-<!--
-    <section class="credentials section" id="credentials" aria-label="Sertifikasi dan Kredensial">
+    <!-- ===================== KONTAK / KOLABORASI ===================== -->
+    <section class="contact section" id="contact" aria-label="Hubungi Kami">
       <div class="container">
-        <h2 class="section__title reveal">Sertifikasi</h2>
-        <div class="credentials__list" id="credentials-list">
-
-          <div class="credential-item reveal">
-            <button class="credential-item__trigger" aria-expanded="false" aria-controls="cert-detail-1">
-              <div class="credential-item__left">
-                <span class="credential-item__icon" aria-hidden="true">🏆</span>
-                <div>
-                  <p class="credential-item__name">Nama Sertifikasi / Pelatihan</p>
-                  <p class="credential-item__issuer">Penerbit · Tahun</p>
-                </div>
-              </div>
-              <span class="credential-item__chevron" aria-hidden="true">›</span>
-            </button>
-            <div class="credential-item__detail" id="cert-detail-1" hidden>
-              <p>Deskripsi singkat sertifikasi, kompetensi yang diuji, atau hal yang dipelajari.</p>
-              <a href="#" class="btn btn--sm" target="_blank" rel="noopener">Verifikasi Sertifikat ↗</a>
-            </div>
-          </div>
-
-          <div class="credential-item reveal">
-            <button class="credential-item__trigger" aria-expanded="false" aria-controls="cert-detail-2">
-              <div class="credential-item__left">
-                <span class="credential-item__icon" aria-hidden="true">📜</span>
-                <div>
-                  <p class="credential-item__name">Nama Sertifikasi Kedua</p>
-                  <p class="credential-item__issuer">Penerbit · Tahun</p>
-                </div>
-              </div>
-              <span class="credential-item__chevron" aria-hidden="true">›</span>
-            </button>
-            <div class="credential-item__detail" id="cert-detail-2" hidden>
-              <p>Deskripsi singkat sertifikasi ini dan relevansinya terhadap bidang keahlian.</p>
-              <a href="#" class="btn btn--sm" target="_blank" rel="noopener">Verifikasi Sertifikat ↗</a>
-            </div>
-          </div>
-
-          <div class="credential-item reveal">
-            <button class="credential-item__trigger" aria-expanded="false" aria-controls="cert-detail-3">
-              <div class="credential-item__left">
-                <span class="credential-item__icon" aria-hidden="true">🎓</span>
-                <div>
-                  <p class="credential-item__name">Nama Sertifikasi Ketiga</p>
-                  <p class="credential-item__issuer">Penerbit · Tahun</p>
-                </div>
-              </div>
-              <span class="credential-item__chevron" aria-hidden="true">›</span>
-            </button>
-            <div class="credential-item__detail" id="cert-detail-3" hidden>
-              <p>Deskripsi singkat sertifikasi ini.</p>
-              <a href="#" class="btn btn--sm" target="_blank" rel="noopener">Verifikasi Sertifikat ↗</a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
--->
-
-    <!-- ===================== KONTAK ===================== -->
-    <section class="contact section" id="contact" aria-label="Hubungi Saya">
-      <div class="container">
-        <h2 class="section__title reveal">Hubungi Saya</h2>
+        <h2 class="section__title reveal">Hubungi Kami</h2>
         <div class="contact__layout">
 
           <div class="contact__info reveal">
-            <p>Punya proyek menarik atau sekadar ingin berdiskusi? Saya selalu terbuka untuk kolaborasi.</p>
+            <p>Punya konsep bisnis yang ingin diwujudkan atau sekadar ingin berdiskusi sirkuit infrastruktur digital? Kami siap berkolaborasi.</p>
             <div class="contact__quick-links">
-              <a href="https://wa.me/6289522693311?text=Halo%20Brama%2C%20saya%20tertarik%20untuk%20berkolaborasi!"
+              <a href="https://wa.me/6289522693311?text=Halo%20Kamiratih%20Labs%2C%20kami%20tertarik%20untuk%20berkolaborasi!"
                  class="quick-link" target="_blank" rel="noopener" aria-label="Hubungi via WhatsApp">
                 <span class="quick-link__icon" aria-hidden="true">💬</span>
                 <span>WhatsApp</span>
@@ -358,24 +290,24 @@
 
           <form class="contact-form reveal" id="contact-form" novalidate>
             <div class="form-group">
-              <label for="name" class="form-label">Nama</label>
-              <input type="text" id="name" name="name" class="form-input" placeholder="Nama lengkap Anda" required />
+              <label for="name" class="form-label">Nama / Perusahaan</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Nama Anda atau Instansi" required />
               <span class="form-error" id="name-error" aria-live="polite"></span>
             </div>
             <div class="form-group">
-              <label for="email" class="form-label">Email</label>
-              <input type="email" id="email" name="email" class="form-input" placeholder="email@contoh.com" required />
+              <label for="email" class="form-label">Email Kerja</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="nama@perusahaan.com" required />
               <span class="form-error" id="email-error" aria-live="polite"></span>
             </div>
             <div class="form-group">
-              <label for="message" class="form-label">Pesan</label>
-              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Ceritakan proyeknya..." rows="5" required></textarea>
+              <label for="message" class="form-label">Detail Proyek</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Ceritakan kebutuhan digital atau konsep visual yang ingin dibangun..." rows="5" required></textarea>
               <span class="form-error" id="message-error" aria-live="polite"></span>
             </div>
             <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
-              Kirim Pesan
+              Kirim Brief Proyek
             </button>
-            <p class="form-success" id="form-success" hidden>✓ Pesan terkirim! Saya akan membalas segera.</p>
+            <p class="form-success" id="form-success" hidden>✓ Brief terkirim! Tim Kamiratih Labs akan merespons dalam waktu 1x24 jam.</p>
           </form>
 
         </div>
@@ -387,7 +319,7 @@
   <!-- ===================== FOOTER ===================== -->
   <footer class="site-footer">
     <div class="container site-footer__inner">
-      <p>© <span id="footer-year"></span> Brama. Dibuat dengan 🤍 dan vanilla JS.</p>
+      <p>© <span id="footer-year"></span> Kamiratih Labs. All Rights Reserved.</p>
       <a href="#hero" class="back-to-top" aria-label="Kembali ke atas">↑</a>
     </div>
   </footer>
